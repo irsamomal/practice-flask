@@ -1,0 +1,10 @@
+{
+  "encoding": "PP",
+  "seq_len": 351,
+  "in_channels": 3,
+  "num_classes": 2,
+  "best_test_auroc": 0.9915,
+  "source": "final_promoter_dataset.csv",
+  "seq_col": "sequence",
+  "label_col": "label"
+}
